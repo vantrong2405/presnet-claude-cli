@@ -1,0 +1,191 @@
+# Slide translations for Vietnamese
+
+# Sections
+sections:
+  overview: "I. TỔNG QUAN"
+  foundation: "II. KIẾN THỨC CỐT LÕI"
+  experience: "III. TRẢI NGHIỆM THỰC TẾ"
+  closing: "IV. TỔNG KẾT"
+
+# Slide 1 - Hero
+slide1:
+  section: "overview"
+  title: "THUYẾT TRÌNH"
+  topic: "Claude CLI"
+  subtitle: "Giao diện Dòng lệnh AI"
+  presenter_label: "Người trình bày:"
+  company_label: "Công ty:"
+  team_label: "Team:"
+  terminal:
+    greeting: "Chào mọi người!"
+    intro: "Xin chào! Em là Claude CLI ạ"
+    question: "Hôm nay chúng ta sẽ học về gì?"
+    intro_response: "Hôm nay em sẽ giới thiệu về:"
+    rules: "• Rules - Quy tắc hành vi tùy chỉnh"
+    skills: "• Skills - Kỹ năng mở rộng"
+    sub_agents: "• Sub-Agents - Agent con chuyên môn hóa"
+    slash_commands: "• Slash Commands - Lệnh tùy chỉnh"
+    hooks: "• Hooks - Hook tùy chỉnh"
+
+# Slide 2 - What Is
+slide2:
+  section: "overview"
+  category: "Giới thiệu Khái niệm"
+  title: "Claude CLI"
+  title_highlight: "là gì?"
+  section_title: "NHANH HƠN IDE"
+  point1:
+    title: "AI Agent chạy trong Terminal"
+    description: "Tương tác trực tiếp qua dòng lệnh, tối ưu cho workflow lập trình."
+  point2:
+    title: "Không phụ thuộc IDE"
+    description: "Sử dụng ở bất cứ đâu: VS Code, Vim, hay SSH session."
+  point3:
+    title: "Hoạt động trên filesystem"
+    description: "Đọc, sửa và tạo file trực tiếp trên ổ cứng với quyền hạn agent."
+  point4:
+    title: "Hỗ trợ MCP, Rules, Skills & Commands"
+    description: "Mở rộng khả năng với Rules tùy chỉnh, Sub-agents, MCP servers, và Slash commands."
+  benefit1: "Không phụ thuộc UI"
+  benefit2: "Không giới hạn file"
+  benefit3: "Thực thi trực tiếp"
+
+# Slide 3 - Comparison (Moved from 4)
+slide3:
+  section: "foundation"
+  title: "Claude CLI so với Cursor"
+  claude_cli: "Claude CLI"
+  cursor: "Cursor"
+  claude_badge: "Tối Ưu Tự Động Hóa"
+  cursor_badge: "Tập Trung UI"
+  claude_description: "AI agent cấp hệ thống được tối ưu hóa cho terminal-first workflows và cơ sở hạ tầng từ xa."
+  cursor_description: "Trợ lý AI dựa trên IDE được xây dựng như một fork của VS Code cho trải nghiệm nhà phát triển tích hợp."
+  strengths: "Điểm mạnh"
+  limitations: "Hạn chế"
+  claude_strengths:
+    - "Tương thích đầy đủ SSH/Server (Headless)"
+    - "Thực thi và phản hồi cực nhanh"
+    - "Truy cập filesystem và công cụ hệ thống trực tiếp"
+  claude_limitations:
+    - "Thiếu UI diff và review code"
+    - "Đường cong học tập dốc cho người không quen terminal"
+  cursor_strengths:
+    - "UI diff và review code vượt trội"
+    - "Visual pair-programming phong phú"
+  cursor_limitations:
+    - "Phụ thuộc hoàn toàn vào môi trường IDE"
+    - "Hạn chế cho server/CLI automation từ xa"
+  quote: "Claude CLI không thay thế IDE."
+  quote_highlight: "Nó giải quyết những bài toán IDE không làm tốt."
+
+# Slide 4A - MCP
+slide4a:
+  section: "foundation"
+  title: "MCP (Servers)"
+  subtitle: "Model Context Protocol"
+  description: "Tiêu chuẩn kết nối Claude với các công cụ và dữ liệu bên ngoài để mở rộng khả năng."
+  tip: "MCP cho phép Claude truy cập databases, APIs và services trực tiếp"
+
+# Slide 4B - Commands
+slide4b:
+  section: "foundation"
+  title: "Commands (Lệnh)"
+  subtitle: "Điều khiển Claude CLI"
+  theory: "Commands là cách trực tiếp để kiểm soát và kích hoạt các workflows trong Claude CLI. Thay vì hỏi và chờ chỉ dẫn, commands cho phép bạn thực hiện hành động ngay lập tức."
+  fast_execution: "Thực thi tức thì"
+  keyboard_shortcuts: "Phím tắt nhanh"
+  description: "Các lệnh điều khiển trực tiếp bao gồm lệnh hệ thống và Slash Commands tùy chỉnh để kích hoạt workflow."
+  tip: "Gõ /help để xem tất cả các lệnh có sẵn"
+
+# Slide 4C - Skills
+slide4c:
+  section: "foundation"
+  title: "Skills (Kỹ năng)"
+  subtitle: "Mở rộng khả năng Claude"
+  description: "Tập hợp công cụ, script và dữ liệu giúp Claude học cách sử dụng các framework hoặc service bên ngoài."
+  tip: "Skills có thể tạo riêng cho từng project"
+
+# Slide 4D - Rules
+slide4d:
+  section: "foundation"
+  title: "Rules (Quy tắc)"
+  subtitle: "Hiến pháp của Project"
+  theory: "Rules là bộ quy tắc giúp AI coding đúng convention hơn. Claude sẽ đọc và tuân theo các quy tắc này để đảm bảo code consistency và tuân thủ standards của team."
+  consistent_code: "Code nhất quán"
+  follow_conventions: "Tuân thủ conventions"
+  description: "Định nghĩa coding conventions và quy trình qua CLAUDE.md hoặc .claude/rules để Claude tuân thủ."
+  quote: "Rules là cách team đảm bảo mọi người code theo một chuẩn"
+  tip: "CLAUDE.md là nơi đầu tiên Claude nhìn vào khi bắt đầu"
+
+# Slide 4E - Agents
+slide4e:
+  section: "foundation"
+  title: "Agents (Tác vụ)"
+  subtitle: "Sub-Agents Chuyên môn hóa"
+  description: "Các 'sub-agent' được cấu hình chuyên biệt với model và prompt riêng để giải quyết các phần việc cụ thể."
+  tip: "Mỗi agent có thể có model khác nhau tùy theo độ phức tạp"
+
+# Slide 4F - Hooks
+slide4f:
+  section: "foundation"
+  title: "Hooks"
+  subtitle: "Trigger Tự Động Theo Sự Kiện"
+  theory: "Hooks là các script tự động chạy tại các sự kiện cụ thể trong quá trình thực thi của Claude. Nó cho phép thông báo desktop, logging, và các workflow tự động hóa."
+  automated_workflow: "Workflow tự động"
+  custom_triggers: "Trigger tùy chỉnh"
+  tip: "Cấu hình hooks trong .claude/settings.local.json để tự động hóa tác vụ lặp lại"
+  location: "Cấu hình trong: .claude/settings.local.json"
+
+# Slide 9 - Commands (formerly Slide 5)
+slide9:
+  section: "experience"
+  title: "Các Lệnh & Demo Nhanh"
+  essential:
+    title: "Lệnh Cần thiết"
+    cmd1: "Quét project, tạo CLAUDE.md"
+    cmd2: "Xóa context phiên hiện tại"
+    cmd3: "Tóm tắt context, tiết kiệm token"
+  session:
+    title: "Quản lý Phiên"
+    cmd1: "Bắt đầu phiên Claude mới"
+    cmd2: "Tiếp tục phiên gần nhất"
+    cmd3: "Quay lại phiên bị tắt"
+  config:
+    title: "Cấu hình & Quyền hạn"
+    cmd1: "Cấu hình hành vi Claude"
+    cmd2: "Cho phép lệnh cụ thể"
+    cmd3: "Bỏ qua xác nhận (automation)"
+  agent:
+    title: "Agent & Skills"
+    cmd1: "Định nghĩa luật coding"
+    cmd2: "Tạo sub-agent chuyên môn"
+    cmd3: "Mở rộng khả năng Claude"
+  quote: "Claude CLI không chỉ trả lời – nó"
+  quote_highlight: "hành động."
+
+# Slide 10 - Configuration (formerly Slide 6)
+slide10:
+  section: "experience"
+  title: "Cấu hình chi tiết"
+  file_tree:
+    rules: "Rules"
+    sub_agents: "Sub-Agents"
+    skills: "System Skills"
+  tab_title: "Cấu hình"
+  status_branch: "main*"
+  status_active: "Claude CLI: HOẠT ĐỘNG"
+
+# Slide 11 - Demo Videos (formerly Slide 7)
+slide11:
+  section: "experience"
+  title: "Demo Nâng cao"
+  subagent_title: "Subagent: UI/UX Review"
+  subagent_desc: "Agent chuyên phân tích và review thiết kế UI/UX với khả năng phân tích hình ảnh."
+  mcp_title: "Subagent: UI Tester"
+  mcp_desc: "Tích hợp browser automation và visual regression testing qua MCP."
+
+# Slide 12 - Thank You (formerly Slide 8)
+slide12:
+  section: "closing"
+  title: "Cảm ơn!"
+  subtitle: "Có câu hỏi?"

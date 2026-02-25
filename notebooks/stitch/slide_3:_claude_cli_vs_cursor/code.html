@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Slide 3: Claude CLI vs Cursor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d97959",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#1f1613",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-100 min-h-screen flex flex-col items-center justify-center p-6 md:p-12 overflow-hidden">
+<!-- Slide Container -->
+<div class="max-w-7xl w-full mx-auto flex flex-col h-full space-y-8">
+<!-- Header Section -->
+<header class="flex justify-between items-end border-b border-primary/20 pb-6">
+<div class="space-y-1">
+<span class="text-primary font-semibold tracking-widest text-sm uppercase">Slide 03 // Comparative Analysis</span>
+<h1 class="text-4xl md:text-5xl font-bold tracking-tight">Claude CLI <span class="text-primary">vs</span> Cursor</h1>
+</div>
+<div class="hidden md:block text-right">
+<div class="text-xs text-primary/60 font-medium">TECH LEAD DECK</div>
+<div class="text-lg font-mono opacity-50">03 / 12</div>
+</div>
+</header>
+<!-- Main Comparison Content -->
+<main class="grid grid-cols-1 md:grid-cols-2 gap-8 flex-grow">
+<!-- Claude CLI Column -->
+<div class="relative group">
+<div class="absolute -inset-0.5 bg-gradient-to-b from-primary/30 to-transparent rounded-xl blur opacity-25 group-hover:opacity-40 transition duration-1000"></div>
+<div class="relative flex flex-col h-full bg-slate-900/40 border border-primary/20 rounded-xl p-8 space-y-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-lg bg-primary flex items-center justify-center shadow-lg shadow-primary/20">
+<span class="material-icons text-white">terminal</span>
+</div>
+<h2 class="text-2xl font-bold tracking-tight">Claude CLI</h2>
+</div>
+<span class="px-3 py-1 rounded-full bg-primary/10 border border-primary/30 text-primary text-xs font-bold uppercase">Automation Native</span>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed">System-level AI agent optimized for terminal-first workflows and remote infrastructure.</p>
+<!-- Pros -->
+<div class="space-y-4">
+<h3 class="text-primary text-xs font-bold uppercase tracking-wider">Strengths</h3>
+<ul class="space-y-3">
+<li class="flex items-start space-x-3">
+<span class="material-icons text-primary text-sm mt-1">check_circle</span>
+<span class="text-sm font-medium">Full SSH/Server Compatibility (Headless)</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="material-icons text-primary text-sm mt-1">check_circle</span>
+<span class="text-sm font-medium">Blazing fast execution &amp; response cycles</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="material-icons text-primary text-sm mt-1">check_circle</span>
+<span class="text-sm font-medium">Scriptable for CI/CD &amp; pipeline automation</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="material-icons text-primary text-sm mt-1">check_circle</span>
+<span class="text-sm font-medium">Direct filesystem &amp; system tool access</span>
+</li>
+</ul>
+</div>
+<!-- Cons -->
+<div class="pt-4 border-t border-primary/10">
+<h3 class="text-slate-500 text-xs font-bold uppercase tracking-wider mb-3">Limitations</h3>
+<ul class="space-y-3 opacity-60">
+<li class="flex items-start space-x-3">
+<span class="material-icons text-sm mt-1">remove_circle_outline</span>
+<span class="text-sm">Lack of visual diff &amp; code review UI</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="material-icons text-sm mt-1">remove_circle_outline</span>
+<span class="text-sm">Steep learning curve for non-terminal users</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Cursor Column -->
+<div class="relative flex flex-col h-full bg-slate-900/20 border border-slate-800 rounded-xl p-8 space-y-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-lg bg-slate-800 flex items-center justify-center border border-slate-700">
+<span class="material-icons text-slate-400">code</span>
+</div>
+<h2 class="text-2xl font-bold tracking-tight text-slate-300">Cursor</h2>
+</div>
+<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-400 text-xs font-bold uppercase">UI Focused</span>
+</div>
+<p class="text-slate-500 text-sm leading-relaxed">IDE-based AI assistant built as a fork of VS Code for integrated developer experiences.</p>
+<!-- Pros -->
+<div class="space-y-4">
+<h3 class="text-slate-400 text-xs font-bold uppercase tracking-wider">Strengths</h3>
+<ul class="space-y-3 text-slate-300">
+<li class="flex items-start space-x-3">
+<span class="material-icons text-slate-500 text-sm mt-1">check_circle</span>
+<span class="text-sm font-medium">Superior visual code review &amp; diffing UI</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="material-icons text-slate-500 text-sm mt-1">check_circle</span>
+<span class="text-sm font-medium">Rich pair-programming visuals &amp; context</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="material-icons text-slate-500 text-sm mt-1">check_circle</span>
+<span class="text-sm font-medium">Seamless VS Code extension ecosystem</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="material-icons text-slate-500 text-sm mt-1">check_circle</span>
+<span class="text-sm font-medium">Low friction for daily frontend/UI work</span>
+</li>
+</ul>
+</div>
+<!-- Cons -->
+<div class="pt-4 border-t border-slate-800">
+<h3 class="text-slate-600 text-xs font-bold uppercase tracking-wider mb-3">Limitations</h3>
+<ul class="space-y-3 opacity-60">
+<li class="flex items-start space-x-3">
+<span class="material-icons text-sm mt-1">remove_circle_outline</span>
+<span class="text-sm">Hard dependency on the IDE environment</span>
+</li>
+<li class="flex items-start space-x-3">
+<span class="material-icons text-sm mt-1">remove_circle_outline</span>
+<span class="text-sm">Limited utility for remote server/CLI automation</span>
+</li>
+</ul>
+</div>
+</div>
+</main>
+<!-- Footer Highlight -->
+<footer class="mt-auto">
+<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 flex flex-col md:flex-row items-center justify-between gap-4">
+<div class="flex items-center space-x-4">
+<div class="p-2 bg-primary/20 rounded-full">
+<span class="material-icons text-primary leading-none">lightbulb</span>
+</div>
+<p class="text-lg md:text-xl font-medium tracking-tight italic">
+                        "Claude CLI không thay thế IDE. <span class="text-primary font-bold">Nó giải quyết những bài toán IDE không làm tốt.</span>"
+                    </p>
+</div>
+<div class="flex space-x-2">
+<div class="w-2 h-2 rounded-full bg-primary/40"></div>
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-primary/40"></div>
+</div>
+</div>
+</footer>
+</div>
+<!-- Background Decor -->
+<div class="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none overflow-hidden opacity-20">
+<div class="absolute -top-1/4 -right-1/4 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="absolute -bottom-1/4 -left-1/4 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[100px]"></div>
+<!-- Abstract Tech Pattern -->
+<div class="absolute inset-0 opacity-10" data-alt="Subtle grid pattern background" style="background-image: radial-gradient(#d97959 0.5px, transparent 0.5px); background-size: 24px 24px;"></div>
+</div>
+</body></html>

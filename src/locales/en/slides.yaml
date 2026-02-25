@@ -1,0 +1,191 @@
+# Slide translations for English
+
+# Sections
+sections:
+  overview: "I. OVERVIEW"
+  foundation: "II. CORE FOUNDATION"
+  experience: "III. HANDS-ON EXPERIENCE"
+  closing: "IV. CONCLUSION"
+
+# Slide 1 - Hero
+slide1:
+  section: "overview"
+  title: "PRESENTATION"
+  topic: "Claude CLI"
+  subtitle: "AI Command Line Interface"
+  presenter_label: "Presenter:"
+  company_label: "Company:"
+  team_label: "Team:"
+  terminal:
+    greeting: "Hello everyone!"
+    intro: "Hi! I'm Claude CLI"
+    question: "What will we learn today?"
+    intro_response: "Today I'll introduce:"
+    rules: "• Rules - Custom behavior rules"
+    skills: "• Skills - Extended capabilities"
+    sub_agents: "• Sub-Agents - Specialized agents"
+    slash_commands: "• Slash Commands - Custom commands"
+    hooks: "• Hooks - Custom hooks"
+
+# Slide 2 - What Is
+slide2:
+  section: "overview"
+  category: "Concept Introduction"
+  title: "Claude CLI"
+  title_highlight: "is what?"
+  section_title: "FASTER THAN IDE"
+  point1:
+    title: "AI Agent runs in Terminal"
+    description: "Interact directly via command line, optimized for programming workflow."
+  point2:
+    title: "IDE Independent"
+    description: "Use anywhere: VS Code, Vim, or SSH session."
+  point3:
+    title: "Works on filesystem"
+    description: "Read, edit, and create files directly on disk with agent permissions."
+  point4:
+    title: "Supports MCP, Rules, Skills & Commands"
+    description: "Extend capabilities with custom Rules, Sub-agents, MCP servers, and Slash commands."
+  benefit1: "UI Independent"
+  benefit2: "Unlimited Files"
+  benefit3: "Direct Execution"
+
+# Slide 3 - Comparison (Moved from 4)
+slide3:
+  section: "foundation"
+  title: "Claude CLI vs Cursor"
+  claude_cli: "Claude CLI"
+  cursor: "Cursor"
+  claude_badge: "Automation Native"
+  cursor_badge: "UI Focused"
+  claude_description: "System-level AI agent optimized for terminal-first workflows and remote infrastructure."
+  cursor_description: "IDE-based AI assistant built as a fork of VS Code for integrated developer experiences."
+  strengths: "Strengths"
+  limitations: "Limitations"
+  claude_strengths:
+    - "Full SSH/Server Compatibility (Headless)"
+    - "Blazing fast execution and response cycles"
+    - "Direct filesystem and system tool access"
+  claude_limitations:
+    - "Lack of visual diff and code review UI"
+    - "Steep learning curve for non-terminal users"
+  cursor_strengths:
+    - "Superior visual code review and diffing UI"
+    - "Rich pair-programming visuals and context"
+  cursor_limitations:
+    - "Hard dependency on the IDE environment"
+    - "Limited utility for remote server/CLI automation"
+  quote: "Claude CLI doesn't replace the IDE."
+  quote_highlight: "It solves problems the IDE doesn't do well."
+
+# Slide 4A - MCP
+slide4a:
+  section: "foundation"
+  title: "MCP (Servers)"
+  subtitle: "Model Context Protocol"
+  description: "A standard for connecting Claude to external tools and data sources to extend capabilities."
+  tip: "MCP enables Claude to access databases, APIs and services directly"
+
+# Slide 4B - Commands
+slide4b:
+  section: "foundation"
+  title: "Commands"
+  subtitle: "Controlling Claude CLI"
+  theory: "Commands are the direct way to control and trigger workflows in Claude CLI. Instead of asking and waiting for instructions, commands let you execute actions immediately."
+  fast_execution: "Instant execution"
+  keyboard_shortcuts: "Keyboard shortcuts"
+  description: "Direct control commands including system commands and custom Slash Commands to trigger workflows."
+  tip: "Type /help to see all available commands"
+
+# Slide 4C - Skills
+slide4c:
+  section: "foundation"
+  title: "Skills"
+  subtitle: "Extend Claude's Capabilities"
+  description: "A collection of tools, scripts, and data that help Claude learn how to use external frameworks or services."
+  tip: "Skills can be created specifically for each project"
+
+# Slide 4D - Rules
+slide4d:
+  section: "foundation"
+  title: "Rules"
+  subtitle: "Project Constitution"
+  theory: "Rules are guidelines that help AI code with correct conventions. Claude reads and follows these rules to ensure code consistency and adherence to team standards."
+  consistent_code: "Consistent code"
+  follow_conventions: "Follow conventions"
+  description: "Define coding conventions and processes via CLAUDE.md or .claude/rules for Claude to follow."
+  quote: "Rules are how teams ensure everyone codes to the same standard"
+  tip: "CLAUDE.md is the first place Claude looks when starting"
+
+# Slide 4E - Agents
+slide4e:
+  section: "foundation"
+  title: "Agents"
+  subtitle: "Specialized Sub-Agents"
+  description: "Specialized 'sub-agents' configured with their own models and prompts to handle specific parts of the work."
+  tip: "Each agent can have a different model based on complexity"
+
+# Slide 4F - Hooks
+slide4f:
+  section: "foundation"
+  title: "Hooks"
+  subtitle: "Automated Event Triggers"
+  theory: "Hooks are custom scripts that automatically run at specific events during Claude's execution. They enable desktop notifications, logging, and custom automation workflows."
+  automated_workflow: "Automated workflow"
+  custom_triggers: "Custom triggers"
+  tip: "Configure hooks in .claude/settings.local.json to automate repetitive tasks"
+  location: "Configure in: .claude/settings.local.json"
+
+# Slide 9 - Commands (formerly Slide 5)
+slide9:
+  section: "experience"
+  title: "Commands & Quick Demo"
+  essential:
+    title: "Essential Commands"
+    cmd1: "Scan project, create CLAUDE.md"
+    cmd2: "Clear current session context"
+    cmd3: "Summarize context, save tokens"
+  session:
+    title: "Session Management"
+    cmd1: "Start new Claude session"
+    cmd2: "Continue recent session"
+    cmd3: "Resume closed session"
+  config:
+    title: "Configuration & Permissions"
+    cmd1: "Configure Claude behavior"
+    cmd2: "Allow specific command"
+    cmd3: "Skip confirmations (automation)"
+  agent:
+    title: "Agent & Skills"
+    cmd1: "Define coding rules"
+    cmd2: "Create specialized sub-agent"
+    cmd3: "Extend Claude capabilities"
+  quote: "Claude CLI doesn't just respond – it"
+  quote_highlight: "acts."
+
+# Slide 10 - Configuration (formerly Slide 6)
+slide10:
+  section: "experience"
+  title: "Under the Hood: Settings"
+  file_tree:
+    rules: "Rules"
+    sub_agents: "Sub-Agents"
+    skills: "System Skills"
+  tab_title: "Configuration"
+  status_branch: "main*"
+  status_active: "Claude CLI: ACTIVE"
+
+# Slide 11 - Demo Videos (formerly Slide 7)
+slide11:
+  section: "experience"
+  title: "Advanced Demos"
+  subagent_title: "Subagent: UI/UX Review"
+  subagent_desc: "Specialized agent for analyzing and reviewing UI/UX designs with vision capabilities."
+  mcp_title: "Subagent: UI Tester"
+  mcp_desc: "Integrated browser automation and visual regression testing via MCP."
+
+# Slide 12 - Thank You (formerly Slide 8)
+slide12:
+  section: "closing"
+  title: "Thank You!"
+  subtitle: "Questions?"

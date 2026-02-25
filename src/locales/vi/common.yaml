@@ -1,0 +1,28 @@
+# Common translations for Vietnamese
+
+# Navigation
+next: "Tiếp"
+previous: "Trước"
+slide: "Slide"
+
+# Footer info
+language: "Ngôn ngữ"
+author: "Đoàn Võ Văn Trọng"
+company: "Tomosia"
+team: "Ruby"
+
+# Language switcher
+switchToEnglish: "Switch to English"
+switchToVietnamese: "Chuyển sang Tiếng Việt"
+
+# Labels
+presenter: "Người trình bày:"
+company_label: "Công ty:"
+team_label: "Team:"
+
+# UI elements
+overview: "Tổng quan"
+concept: "Khái niệm"
+commands_reference: "Tham chiếu lệnh"
+comparison: "So sánh"
+configuration: "Cấu hình"

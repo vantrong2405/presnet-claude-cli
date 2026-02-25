@@ -1,0 +1,28 @@
+# Common translations for English
+
+# Navigation
+next: "Next"
+previous: "Previous"
+slide: "Slide"
+
+# Footer info
+language: "Language"
+author: "Đoàn Võ Văn Trọng"
+company: "Tomosia"
+team: "Ruby"
+
+# Language switcher
+switchToEnglish: "Switch to English"
+switchToVietnamese: "Switch to Vietnamese"
+
+# Labels
+presenter: "Presenter:"
+company_label: "Company:"
+team_label: "Team:"
+
+# UI elements
+overview: "Overview"
+concept: "Concept"
+commands_reference: "Commands Reference"
+comparison: "Comparison"
+configuration: "Configuration"

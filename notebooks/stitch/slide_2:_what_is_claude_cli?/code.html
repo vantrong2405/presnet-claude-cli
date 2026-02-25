@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Claude CLI - Slide 2: What is Claude CLI?</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d97959",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#1f1613",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow: hidden;
+        }
+        .terminal-shadow {
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-stone-800 dark:text-stone-200 min-h-screen flex flex-col font-display">
+<!-- Top Navigation / Slide Status -->
+<nav class="p-6 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+<span class="material-icons text-white text-sm">terminal</span>
+</div>
+<span class="font-bold text-xl tracking-tight uppercase">Claude CLI</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-stone-500 dark:text-stone-400 font-medium tracking-widest text-sm">SLIDE 02 <span class="text-primary">/</span> 04</span>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-grow grid grid-cols-1 lg:grid-cols-2 items-center px-12 lg:px-24 gap-16">
+<!-- Left Side: Content -->
+<div class="space-y-8">
+<div class="space-y-4">
+<span class="text-primary font-semibold tracking-widest text-sm uppercase">Concept Introduction</span>
+<h1 class="text-5xl lg:text-7xl font-bold leading-tight">
+                    Claude CLI <br/>
+<span class="text-primary">là gì?</span>
+</h1>
+</div>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<div class="mt-1 bg-primary/20 p-2 rounded-lg">
+<span class="material-icons text-primary">terminal</span>
+</div>
+<div>
+<h3 class="text-xl font-bold">AI Agent chạy trong Terminal</h3>
+<p class="text-stone-500 dark:text-stone-400">Tương tác trực tiếp qua dòng lệnh, tối ưu cho workflow lập trình.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="mt-1 bg-primary/20 p-2 rounded-lg">
+<span class="material-icons text-primary">cloud_off</span>
+</div>
+<div>
+<h3 class="text-xl font-bold">Không phụ thuộc IDE</h3>
+<p class="text-stone-500 dark:text-stone-400">Sử dụng ở bất cứ đâu: VS Code, Vim, hay SSH session.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="mt-1 bg-primary/20 p-2 rounded-lg">
+<span class="material-icons text-primary">folder_open</span>
+</div>
+<div>
+<h3 class="text-xl font-bold">Hoạt động trên filesystem</h3>
+<p class="text-stone-500 dark:text-stone-400">Đọc, sửa và tạo file trực tiếp trên ổ cứng với quyền hạn agent.</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Right Side: Terminal UI -->
+<div class="relative">
+<!-- Decorative background elements -->
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-48 h-48 bg-primary/5 rounded-full blur-2xl"></div>
+<!-- Terminal Window -->
+<div class="relative bg-[#1a1311] rounded-xl border border-stone-800 terminal-shadow overflow-hidden font-mono text-sm lg:text-base">
+<!-- Window Header -->
+<div class="bg-stone-800/50 px-4 py-3 flex items-center justify-between border-b border-stone-700">
+<div class="flex gap-2">
+<div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+<div class="w-3 h-3 rounded-full bg-green-500/80"></div>
+</div>
+<div class="text-stone-500 text-xs">zsh — claude-cli — 80x24</div>
+<div class="w-12"></div>
+</div>
+<!-- Window Content -->
+<div class="p-6 space-y-4 min-h-[300px]">
+<div class="flex gap-2">
+<span class="text-primary font-bold">$</span>
+<span class="text-stone-300">claude run build</span>
+</div>
+<div class="text-stone-500 pl-4 space-y-1">
+<div><span class="text-blue-400">ℹ</span> Analysis of project structure...</div>
+<div><span class="text-blue-400">ℹ</span> Running production build...</div>
+<div><span class="text-green-500">✔</span> Build completed in 2.4s</div>
+</div>
+<div class="flex gap-2 pt-2">
+<span class="text-primary font-bold">$</span>
+<span class="text-stone-300">claude fix errors</span>
+</div>
+<div class="text-stone-500 pl-4 space-y-1">
+<div><span class="text-yellow-500">⚠</span> Found 2 linting errors in <span class="underline">src/utils.ts</span></div>
+<div><span class="text-blue-400">ℹ</span> Applying automated fixes...</div>
+<div><span class="text-green-500">✔</span> Successfully fixed all issues.</div>
+</div>
+<div class="flex gap-2 pt-2">
+<span class="text-primary font-bold">$</span>
+<span class="w-2 h-5 bg-primary animate-pulse"></span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Highlight Banner -->
+<footer class="mt-auto">
+<div class="mx-6 mb-6 lg:mx-12 lg:mb-12">
+<div class="bg-primary/10 border-t-2 border-primary rounded-xl p-8 flex flex-col lg:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-4">
+<span class="text-primary font-bold text-xl">NHANH HƠN IDE</span>
+</div>
+<div class="h-px lg:h-8 w-full lg:w-px bg-primary/30"></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-16 w-full lg:w-auto">
+<div class="flex items-center gap-3">
+<span class="material-icons text-primary/70">visibility_off</span>
+<span class="font-medium">Không phụ thuộc UI</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-icons text-primary/70">all_inclusive</span>
+<span class="font-medium">Không giới hạn file</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-icons text-primary/70">flash_on</span>
+<span class="font-medium">Thực thi trực tiếp</span>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<!-- Slide Navigation Arrows -->
+<div class="fixed bottom-10 right-10 flex gap-4">
+<button class="w-12 h-12 rounded-full border border-stone-700 flex items-center justify-center hover:bg-stone-800 transition-colors">
+<span class="material-icons">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center hover:opacity-90 transition-opacity">
+<span class="material-icons">chevron_right</span>
+</button>
+</div>
+</body></html>

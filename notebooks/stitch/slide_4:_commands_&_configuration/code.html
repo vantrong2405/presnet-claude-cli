@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d97959",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#1f1613",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .code-line-number::before {
+                content: attr(data-line);
+                @apply inline-block w-8 mr-4 text-right text-zinc-600 select-none;
+            }
+        }
+    </style>
+<title>Claude CLI - Technical Configuration</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-200 min-h-screen flex items-center justify-center p-4 lg:p-8">
+<div class="max-w-7xl w-full aspect-video bg-zinc-950 border border-zinc-800 rounded-xl shadow-2xl overflow-hidden flex flex-col">
+<div class="h-10 bg-[#2a1e1a] border-b border-zinc-800 flex items-center px-4 justify-between select-none">
+<div class="flex items-center space-x-2">
+<div class="flex space-x-1.5 mr-4">
+<div class="w-3 h-3 rounded-full bg-red-500/30 border border-red-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-500/30 border border-yellow-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-green-500/30 border border-green-500/50"></div>
+</div>
+<span class="text-xs text-zinc-400 font-medium uppercase tracking-widest">Slide 04 // Commands &amp; Configuration</span>
+</div>
+<div class="flex items-center space-x-4 text-xs text-zinc-500">
+<div class="flex items-center">
+<span class="material-icons text-[14px] mr-1">code</span>
+<span>Claude-CLI-v1.4.2</span>
+</div>
+</div>
+</div>
+<div class="flex-1 flex overflow-hidden">
+<aside class="w-64 bg-[#1a1311] border-r border-zinc-800 flex flex-col">
+<div class="p-3 text-[10px] uppercase font-bold text-zinc-500 tracking-wider">Explorer</div>
+<div class="flex-1 overflow-y-auto px-2">
+<div class="flex items-center py-1 text-zinc-300">
+<span class="material-icons text-sm mr-1 text-zinc-500">expand_more</span>
+<span class="material-icons text-sm mr-2 text-primary/80">folder</span>
+<span class="text-sm font-semibold tracking-tight uppercase">Claude_Project</span>
+</div>
+<div class="ml-4">
+<div class="flex items-center py-1 text-zinc-300">
+<span class="material-icons text-sm mr-1 text-zinc-500">expand_more</span>
+<span class="material-icons text-sm mr-2 text-primary/80">folder</span>
+<span class="text-sm">.claude</span>
+</div>
+<div class="ml-4">
+<div class="flex items-center py-1 text-zinc-300">
+<span class="material-icons text-sm mr-1 text-zinc-500">expand_more</span>
+<span class="material-icons text-sm mr-2 text-zinc-500">folder</span>
+<span class="text-sm italic">rules</span>
+</div>
+<div class="ml-6 flex items-center py-1.5 px-2 bg-primary/20 border-l-2 border-primary -ml-2 rounded-r">
+<span class="material-icons text-sm mr-2 text-primary">description</span>
+<span class="text-sm text-white font-medium">coding.md</span>
+</div>
+</div>
+<div class="ml-4 mt-1">
+<div class="flex items-center py-1 text-zinc-400">
+<span class="material-icons text-sm mr-1 text-zinc-600">chevron_right</span>
+<span class="material-icons text-sm mr-2 text-zinc-500">folder</span>
+<span class="text-sm italic">agents</span>
+</div>
+</div>
+<div class="ml-4">
+<div class="flex items-center py-1 text-zinc-400">
+<span class="material-icons text-sm mr-1 text-zinc-600">chevron_right</span>
+<span class="material-icons text-sm mr-2 text-zinc-500">folder</span>
+<span class="text-sm italic">skills</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 border-t border-zinc-800 bg-zinc-900/50">
+<div class="text-[10px] text-zinc-500 mb-2 uppercase tracking-tighter">System Integrity</div>
+<div class="flex gap-1 h-1.5">
+<div class="flex-1 bg-primary/40 rounded-full"></div>
+<div class="flex-1 bg-primary/40 rounded-full"></div>
+<div class="flex-1 bg-primary rounded-full"></div>
+<div class="flex-1 bg-zinc-700 rounded-full"></div>
+</div>
+</div>
+</aside>
+<main class="flex-1 flex flex-col bg-background-dark overflow-hidden">
+<div class="h-9 bg-[#1a1311] flex items-center">
+<div class="h-full px-4 flex items-center bg-background-dark border-t-2 border-primary text-xs text-white">
+<span class="material-icons text-[14px] mr-2 text-primary">description</span>
+                    coding.md
+                    <span class="material-icons text-[12px] ml-4 text-zinc-600">close</span>
+</div>
+<div class="h-full px-4 flex items-center text-zinc-500 text-xs border-r border-zinc-800">
+<span class="material-icons text-[14px] mr-2">settings_suggest</span>
+                    config.yaml
+                </div>
+</div>
+<div class="px-4 py-1.5 bg-background-dark/50 border-b border-zinc-800/50 flex items-center text-[11px] text-zinc-500">
+<span>CLAUDE_PROJECT</span>
+<span class="material-icons text-[12px] mx-1">chevron_right</span>
+<span>.claude</span>
+<span class="material-icons text-[12px] mx-1">chevron_right</span>
+<span>rules</span>
+<span class="material-icons text-[12px] mx-1 text-zinc-400">chevron_right</span>
+<span class="text-zinc-300 italic">coding.md</span>
+</div>
+<div class="flex-1 flex overflow-hidden">
+<div class="flex-1 overflow-y-auto p-4 font-mono text-sm">
+<div class="space-y-1">
+<div class="code-line-number" data-line="1"><span class="text-zinc-500"># coding.md</span></div>
+<div class="code-line-number" data-line="2"></div>
+<div class="code-line-number" data-line="3"><span class="text-zinc-500">## Code Style Enforcement</span></div>
+<div class="code-line-number" data-line="4"><span class="text-zinc-300">- Always use </span><span class="text-primary">functional components</span><span class="text-zinc-300"> over class components.</span></div>
+<div class="code-line-number" data-line="5"><span class="text-zinc-300">- Enforce </span><span class="text-primary">Tailwind CSS</span><span class="text-zinc-300"> for all UI layers.</span></div>
+<div class="code-line-number" data-line="6"><span class="text-zinc-300">- Mock all external API calls using MSW in tests.</span></div>
+<div class="code-line-number" data-line="7"></div>
+<div class="code-line-number" data-line="8"><span class="text-zinc-500">## Commit Format</span></div>
+<div class="code-line-number" data-line="9"><span class="text-zinc-300">- Follow conventional commits: </span><span class="text-emerald-500">feat(scope): description</span></div>
+<div class="code-line-number" data-line="10"></div>
+<div class="code-line-number" data-line="11"><span class="text-zinc-500">## Testing Strategy</span></div>
+<div class="code-line-number" data-line="12"><span class="text-zinc-300">- Coverage threshold: 85%</span></div>
+<div class="code-line-number" data-line="13"><span class="text-zinc-300">- Prefer Vitest over Jest for ESM performance.</span></div>
+<div class="code-line-number" data-line="14"></div>
+<div class="code-line-number" data-line="15"><span class="text-zinc-500">## Agent Prompt Injection</span></div>
+<div class="code-line-number" data-line="16"><span class="text-zinc-300">- Include @security standards on all DB operations.</span></div>
+</div>
+</div>
+<aside class="w-80 border-l border-zinc-800 bg-[#16100e] p-6 overflow-y-auto">
+<div class="mb-8">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-xl">gavel</span>
+<h2 class="text-white font-bold text-sm uppercase tracking-wider">Rules &amp; Constraints</h2>
+</div>
+<p class="text-zinc-400 text-xs leading-relaxed">
+                            Markdown-based instructions governing agent behavior. Rules are <span class="text-primary">context-aware</span> and automatically injected into the system prompt.
+                        </p>
+</div>
+<div class="mb-8">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary text-xl">smart_toy</span>
+<h3 class="text-white font-bold text-[11px] uppercase tracking-widest">Sub-Agents</h3>
+</div>
+<div class="space-y-3">
+<div class="p-3 bg-zinc-900/50 border border-zinc-800 rounded">
+<span class="text-primary font-bold text-[10px] block mb-1">ARCHITECT</span>
+<p class="text-zinc-400 text-[10px] leading-tight">Structural planning &amp; dependency mapping.</p>
+</div>
+<div class="p-3 bg-zinc-900/50 border border-zinc-800 rounded">
+<span class="text-primary font-bold text-[10px] block mb-1">TESTER</span>
+<p class="text-zinc-400 text-[10px] leading-tight">Unit/Integration test coverage enforcement.</p>
+</div>
+</div>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary text-xl">extension</span>
+<h3 class="text-white font-bold text-[11px] uppercase tracking-widest">System Skills</h3>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2 py-1 bg-zinc-800 rounded border border-zinc-700 text-[9px] font-mono text-zinc-300">GIT_PR_AUTOMATION</span>
+<span class="px-2 py-1 bg-zinc-800 rounded border border-zinc-700 text-[9px] font-mono text-zinc-300">DB_SCHEMA_MIGRATE</span>
+<span class="px-2 py-1 bg-zinc-800 rounded border border-zinc-700 text-[9px] font-mono text-zinc-300">CI_PIPELINE_MONITOR</span>
+</div>
+</div>
+</aside>
+</div>
+<footer class="h-6 bg-primary text-white flex items-center px-4 text-[10px] font-medium justify-between">
+<div class="flex items-center space-x-4">
+<div class="flex items-center">
+<span class="material-icons text-[12px] mr-1">account_tree</span>
+<span>main*</span>
+</div>
+<div class="flex items-center">
+<span class="material-icons text-[12px] mr-1">sync</span>
+<span>Claude CLI: ACTIVE</span>
+</div>
+</div>
+<div class="flex items-center space-x-4">
+<span>Ln 4, Col 12</span>
+<span>UTF-8</span>
+<span>Markdown</span>
+</div>
+</footer>
+</main>
+</div>
+</div>
+
+</body></html>
